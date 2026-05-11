@@ -1,0 +1,1 @@
+declare module "jsvectormap/dist/jsvectormap.css";
